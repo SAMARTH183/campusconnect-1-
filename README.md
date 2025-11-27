@@ -111,4 +111,4 @@ MIT License - feel free to use this project as a starting point for your own col
 
 ---
 
-Built with ❤️ using Next.js, React, and Google Gemini AI
+Built with ❤️ using Next.js, React
