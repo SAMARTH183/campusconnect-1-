@@ -89,10 +89,7 @@ Visit these profiles to see the platform in action:
 - `/profile/4` - Ananya Reddy (IT Student, ML Researcher)
 - `/profile/11` - Dr. Rajesh Kumar (CS Faculty, Research Professor)
 
-## 🔑 Environment Variables
 
-Required:
-- `GEMINI_API_KEY` - Get from [Google AI Studio](https://makersuite.google.com/app/apikey)
 
 ## 🎯 Next Steps
 
